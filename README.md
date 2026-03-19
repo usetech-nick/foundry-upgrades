@@ -1,66 +1,35 @@
-## Foundry
+# 🧪 Foundry Upgradeable Contracts (Cyfrin Course)
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+This repository contains my practice work while learning **upgradeable smart contracts** using Foundry, based on the Cyfrin advanced course.
 
-Foundry consists of:
+## 🚀 What I'm Learning
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+* UUPS (Universal Upgradeable Proxy Standard) pattern
+* Writing upgradeable contracts using OpenZeppelin
+* Initializers vs constructors
+* Proxy deployment and upgrades
+* Storage considerations across versions
 
-## Documentation
+## 📦 Contracts
 
-https://book.getfoundry.sh/
+* **BoxV1.sol** → Basic storage contract
+* **BoxV2.sol** → Upgraded version with additional functionality
 
-## Usage
+## ⚙️ Tech Stack
 
-### Build
+* Foundry
+* Solidity
+* OpenZeppelin Upgradeable Contracts
 
-```shell
-$ forge build
-```
+## 🛠️ Scripts
 
-### Test
+* `DeployBox.s.sol` → Deploys the upgradeable contract setup
 
-```shell
-$ forge test
-```
+## 📌 Note
 
-### Format
+This is a **learning project**, not production-ready code.
+I'm actively exploring upgrade patterns and best practices in smart contract development.
 
-```shell
-$ forge fmt
-```
+---
 
-### Gas Snapshots
-
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+💡 Goal: Build strong fundamentals in upgradeable contracts for real-world Web3 development.
